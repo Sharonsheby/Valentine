@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Happy Valentine's Day ❤️</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+
+        background: url("./WhatsApp\ Image\ 2026-02-14\ at\ 12.51.28\ PM.jpeg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* Dark blur overlay */
+      body::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(3px);
+        z-index: 0;
+      }
+
+      .card {
+        position: relative;
+        z-index: 1;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        animation: fadeIn 2s ease;
+      }
+
+      h1 {
+        color: #ff4b5c;
+      }
+
+      p {
+        font-size: 18px;
+        color: #333;
+      }
+
+      /* Button Style */
+      button {
+        margin-top: 20px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        background: #ff4b5c;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+
+      /* Button Move Effect */
+      button:hover {
+        background: #ff1e3c;
+        transform: translateY(-18px);
+      }
+
+      /* Fade animation */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>Happy Valentine's Day My Love ❤️</h1>
+
+      <p>
+        Every moment with you is special 💕 <br />
+        Thank you for being my happiness and strength.
+      </p>
+
+      <button onclick="showMessage()">Click Me 💌</button>
+    </div>
+
+    <script>
+      function showMessage() {
+        alert("I Love You Forever ❤️");
+      }
+    </script>
+  </body>
+</html>
